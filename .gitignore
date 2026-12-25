@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+data/*.csv
+data/*.pcap
+*.h5
+*.keras
+
+*.pkl
+results/
+models/
